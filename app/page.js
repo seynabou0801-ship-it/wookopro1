@@ -207,7 +207,7 @@ export default function HomePage() {
                 </h1>
                 
                 <p className="text-lg sm:text-xl text-gray-600 leading-relaxed">
-                  Pas d'app à télécharger. Envoyez votre numéro, votre ville et votre besoin — on vous trouve un pro vérifié en moins de 2 min.
+                  Une application connectée à WhatsApp, pensée pour les habitudes des Sénégalais. Envoyez votre numéro, votre ville et votre besoin — on vous trouve un pro vérifié en moins de 2 min.
                 </p>
               </div>
 
@@ -671,7 +671,7 @@ export default function HomePage() {
                 ))}
               </div>
               <p className="text-gray-700 mb-4 leading-relaxed">
-                "Pas d'app, juste WhatsApp. Exactement ce qu'il nous faut."
+                "L'application est connectée à WhatsApp. Exactement ce qu'il nous faut."
               </p>
               <div className="border-t pt-4">
                 <p className="font-semibold text-gray-900">Fatou D.</p>
@@ -881,7 +881,7 @@ export default function HomePage() {
       {/* Footer Premium */}
       <footer className="bg-white border-t py-12">
         <div className="max-w-7xl mx-auto px-6 sm:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
             {/* Logo & Description */}
             <div className="space-y-4">
               <h2 className="text-2xl font-bold">
@@ -910,6 +910,28 @@ export default function HomePage() {
                 <li>
                   <Link href="/login" className="text-gray-600 hover:text-[#FF7A00] transition-colors">
                     Connexion
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Liens métiers SEO */}
+            <div>
+              <h3 className="font-bold text-gray-900 mb-4">Artisans à Dakar</h3>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <Link href="/plombier-dakar" className="text-gray-600 hover:text-[#FF7A00] transition-colors">
+                    Plombier à Dakar
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/electricien-dakar" className="text-gray-600 hover:text-[#FF7A00] transition-colors">
+                    Électricien à Dakar
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/menuisier-dakar" className="text-gray-600 hover:text-[#FF7A00] transition-colors">
+                    Menuisier à Dakar
                   </Link>
                 </li>
               </ul>

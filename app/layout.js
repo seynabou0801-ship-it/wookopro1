@@ -1,8 +1,20 @@
 import './globals.css'
 
 export const metadata = {
+  metadataBase: new URL('https://wookopro.com'),
   title: 'WookoPRO - Marketplace de Services au Sénégal',
-  description: 'Plateforme WhatsApp-first qui connecte clients et prestataires au Sénégal',
+  description:
+    "Application connectée à WhatsApp qui met en relation clients et artisans qualifiés à Dakar et au Sénégal : plombier, électricien, menuisier et autres professionnels.",
+  alternates: { canonical: 'https://wookopro.com' },
+  openGraph: {
+    title: 'WookoPRO - Marketplace de Services au Sénégal',
+    description:
+      "Application connectée à WhatsApp qui met en relation clients et artisans qualifiés à Dakar et au Sénégal.",
+    url: 'https://wookopro.com',
+    siteName: 'Wooko PRO',
+    locale: 'fr_SN',
+    type: 'website',
+  },
 }
 
 export default function RootLayout({ children }) {
